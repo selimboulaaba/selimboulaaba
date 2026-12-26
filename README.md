@@ -2,14 +2,23 @@
 
 Hi there, my name is Selim Boulaaba, a Full Stack Developer with vast experience in the full project life cycle from design to implementation to integration.
 
-I enjoy working in teams, collaborating, pair programming and i have a persistant experience of building and developing in the Information Technology industry, in chich I provide strong technical direction across multiple projects.
+I enjoy working in teams, collaborating, pair programming, and I have persistent experience of building and developing in the Information Technology industry, in which I provide strong technical direction across multiple projects.
 
 ## Stats 👋
-  
-[![trophy](https://github-profile-trophy.vercel.app/?username=selimboulaaba&theme=discord&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-  
 
-![](https://komarev.com/ghpvc/?username=selimboulaaba)
+<p>
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
+</p>
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=selimboulaaba&theme=transparent&hide_border=true)](https://git.io/streak-stats)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img alt="Contribution snake" src="./profile/snake.svg" />
+</picture>
+
+![Profile views](https://komarev.com/ghpvc/?username=selimboulaaba&color=blue&style=flat)
 
 ## Socials 👋
 
